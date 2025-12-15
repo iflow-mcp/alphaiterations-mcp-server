@@ -90,6 +90,9 @@ def web_search(input: WebSearchInput):
     except Exception as e:
         return {"error": f"Web search error: {str(e)}"}
 
-if __name__ == "__main__":
+def main():
     print("🔥 MCP server running...")
     mcp.run()
+
+if __name__ == "__main__":
+    main()

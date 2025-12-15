@@ -1,0 +1,31 @@
+[project]
+name = "alphaiterations-mcp-server"
+version = "0.1.0"
+description = "MCP Server with LangGraph Agent"
+readme = "README.MD"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.0",
+    "langchain",
+    "langgraph",
+    "langchain-mcp-adapters",
+    "httpx",
+    "uvicorn",
+    "openai",
+    "requests",
+    "python-dotenv",
+    "setuptools>=61.0",
+    "wheel",
+]
+
+[project.scripts]
+alphaiterations-mcp-server = "mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]
+namespaces = false
